@@ -8,8 +8,8 @@
 ## Fuzzing
 
 * [afl.rs] is a [Fuzz Testing][fuzz_testing] tool that generates pseudo-random data as input into a binary. It is built upon the tool [American fuzzy lop][afl]. See this [post][afl_post] to see how to get it up and running.
-* [cargo-fuzz][cargo-fuzz] is a new fuzzing tool that is built upon the LLVM project [libfuzzer]. As opposed to [afl.rs], [libfuzzer] links directly to the thing-to-be-tested, and directly fuzzes a function.
-* [quickcheck][quickcheck] is a library to generate random input for test cases.
+* [cargo-fuzz] is a new fuzzing tool that is built upon the LLVM project [libfuzzer]. As opposed to [afl.rs], [libfuzzer] links directly to the thing-to-be-tested, and directly fuzzes a function.
+* [rust-san] has a series of examples on how to use Rust's new experimental support for [AddressSanitizer], [LeakSanitizer], [MemorySanitizer], and [ThreadSanitizer].
 
 [afl.rs]: https://github.com/rust-fuzz/afl.rs
 [fuzz_testing]: https://en.wikipedia.org/wiki/Fuzz_testing]
@@ -17,4 +17,14 @@
 [afl_post]: http://blog.troutwine.us/2017/01/06/american-fuzzy-loping-rust/
 [cargo-fuzz]: https://github.com/rust-fuzz/cargo-fuzz
 [libfuzzer]: http://llvm.org/docs/LibFuzzer.html
+[rust-san]: https://github.com/japaric/rust-san
+[AddressSanitizer]: https://clang.llvm.org/docs/AddressSanitizer.html
+[LeakSanitizer]: https://clang.llvm.org/docs/LeakSanitizer.html
+[MemorySanitizer]: https://clang.llvm.org/docs/MemorySanitizer.html
+[ThreadSanitizer]: https://clang.llvm.org/docs/ThreadSanitizer.html
+
+## Testing
+
+* [quickcheck] is a library to generate random input for test cases.
+
 [quickcheck]: https://github.com/BurntSushi/quickcheck
