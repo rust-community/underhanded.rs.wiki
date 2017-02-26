@@ -28,3 +28,11 @@
 * [quickcheck] is a library to generate random input for test cases.
 
 [quickcheck]: https://github.com/BurntSushi/quickcheck
+
+# Coding with Unsafe Code
+
+* [Rustonomicon] is a book all about how to write safe unsafe code.
+* [Too Many Lists] is a book all about writing a doubly linked list, which needs `unsafe` to resolve the ambiguity on who is responsible for destroying the link list nodes.
+
+[Rustonomicon]: https://doc.rust-lang.org/nomicon/
+[Too Many Lists]: http://cglab.ca/~abeinges/blah/too-many-lists/book/
