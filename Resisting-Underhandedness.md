@@ -1,3 +1,10 @@
+## Code Health
+
+* [clippy] is a tool that adds many lints to the Rust compiler to catch common mistakes. See this [post] to understand how it can help.
+
+[clippy]: https://github.com/Manishearth/rust-clippy
+[post]: [http://manishearth.github.io/blog/2017/01/21/mitigating-underhandedness-clippy/
+
 ## Fuzzing
 
 * [afl.rs] is a [Fuzz Testing][fuzz_testing] tool that generates pseudo-random data as input into a binary. It is built upon the tool [American fuzzy lop][afl]. See this [post][afl_post] to see how to get it up and running.
