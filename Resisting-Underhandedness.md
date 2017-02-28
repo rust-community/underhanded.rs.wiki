@@ -21,13 +21,10 @@ This is a living document all about unsafety and general underhandedness. Please
 ## Testing
 
 * [Rust Book][testing-book] chapter on testing.
-* [clippy] is a tool that adds many lints to the Rust compiler to catch common mistakes. See this [post][clippy-post] to understand how it can help.
 * [quickcheck] is a library to generate random input for test cases.
 * [compiletest] is a test framework that allows developers to check if their code is properly failing to compile. This helps to validate if you are creating a safe wrapper around unsafe code.
 
 [testing-book]: https://doc.rust-lang.org/book/testing.html
-[clippy]: https://github.com/Manishearth/rust-clippy
-[clippy-post]: http://manishearth.github.io/blog/2017/01/21/mitigating-underhandedness-clippy/
 [quickcheck]: https://github.com/BurntSushi/quickcheck
 [compiletest]: https://github.com/laumann/compiletest-rs
 
@@ -49,6 +46,15 @@ This is a living document all about unsafety and general underhandedness. Please
 [LeakSanitizer]: https://clang.llvm.org/docs/LeakSanitizer.html
 [MemorySanitizer]: https://clang.llvm.org/docs/MemorySanitizer.html
 [ThreadSanitizer]: https://clang.llvm.org/docs/ThreadSanitizer.html
+
+## Code Health
+
+* [clippy] is a tool that adds many lints to the Rust compiler to catch common mistakes. See this [post][clippy-post] to understand how it can help.
+* [rustfmt] is a tool to automatically and consistently format Rust code. It can be used to help avoid underhanded syntax formatting.
+
+[clippy]: https://github.com/Manishearth/rust-clippy
+[clippy-post]: http://manishearth.github.io/blog/2017/01/21/mitigating-underhandedness-clippy/
+[rustfmt]: https://github.com/rust-lang-nursery/rustfmt
 
 ## Rust Bugs
 
