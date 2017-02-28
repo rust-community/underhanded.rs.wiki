@@ -56,6 +56,14 @@ This is a living document all about unsafety and general underhandedness. Please
 [clippy-post]: http://manishearth.github.io/blog/2017/01/21/mitigating-underhandedness-clippy/
 [rustfmt]: https://github.com/rust-lang-nursery/rustfmt
 
+## Security
+
+* [RustSec Advisory Database] is a repository of security advisories filed against Rust crates.
+* [cargo-audit] is tool that will audit a `Cargo.lock` file for the use of crates with security vulnerabilities.
+
+[RustSec Advisory Database]: https://github.com/RustSec/advisory-db
+[cargo-audit]: https://github.com/RustSec/cargo-audit
+
 ## Rust Bugs
 
 * [I-unsound] - open soundness issues in the Rust compiler that are a likely target for avoiding the Rust
