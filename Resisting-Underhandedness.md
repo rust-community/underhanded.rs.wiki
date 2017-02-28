@@ -18,12 +18,18 @@ This is a living document all about unsafety and general underhandedness. Please
 [erickt-compiletest]: http://erickt.github.io/blog/2015/09/22/if-you-use-unsafe/
 [compiletest]: https://github.com/laumann/compiletest-rs
 
-## Code Health
+## Testing
 
-* [clippy] is a tool that adds many lints to the Rust compiler to catch common mistakes. See this [post] to understand how it can help.
+* [Rust Book][testing-book] chapter on testing.
+* [clippy] is a tool that adds many lints to the Rust compiler to catch common mistakes. See this [post][clippy-post] to understand how it can help.
+* [quickcheck] is a library to generate random input for test cases.
+* [compiletest] is a test framework that allows developers to check if their code is properly failing to compile. This helps to validate if you are creating a safe wrapper around unsafe code.
 
+[testing-book]: https://doc.rust-lang.org/book/testing.html
 [clippy]: https://github.com/Manishearth/rust-clippy
-[post]: [http://manishearth.github.io/blog/2017/01/21/mitigating-underhandedness-clippy/
+[clippy-post]: http://manishearth.github.io/blog/2017/01/21/mitigating-underhandedness-clippy/
+[quickcheck]: https://github.com/BurntSushi/quickcheck
+[compiletest]: https://github.com/laumann/compiletest-rs
 
 ## Fuzzing
 
@@ -44,19 +50,8 @@ This is a living document all about unsafety and general underhandedness. Please
 [MemorySanitizer]: https://clang.llvm.org/docs/MemorySanitizer.html
 [ThreadSanitizer]: https://clang.llvm.org/docs/ThreadSanitizer.html
 
-## Testing
-
-* [Rust Book][testing-book] chapter on testing.
-* [quickcheck] is a library to generate random input for test cases.
-* [compiletest] is a test framework that allows developers to check if their code is properly failing to compile. This helps to validate if you are creating a safe wrapper around unsafe code.
-
-[testing-book]: https://doc.rust-lang.org/book/testing.html
-[quickcheck]: https://github.com/BurntSushi/quickcheck
-[compiletest]: https://github.com/laumann/compiletest-rs
-
 ## Rust Bugs
 
-* [I-unsound] - open soundness issues in the Rust compiler that are a likely target for avoiding the Rust 
+* [I-unsound] - open soundness issues in the Rust compiler that are a likely target for avoiding the Rust
 
 [I-unsound]: https://github.com/rust-lang/rust/issues?q=is%3Aopen+is%3Aissue+label%3AI-unsound
-
