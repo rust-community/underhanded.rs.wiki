@@ -53,5 +53,16 @@ This is a living document all about unsafety and general underhandedness. Please
 ## Rust Bugs
 
 * [I-unsound] - open soundness issues in the Rust compiler that are a likely target for avoiding the Rust
+* [Rust version 1.15.1] was released due to a bug in 1.15.0 where `as_mut_slice` was accidentally written to apply to immutable functions:
+
+```rust
+pub fn as_mut_slice(&self) -> &mut [T] {
+    unsafe {
+        slice::from_raw_parts_mut(self.ptr as *mut T, self.len())
+    }
+}
+```
 
 [I-unsound]: https://github.com/rust-lang/rust/issues?q=is%3Aopen+is%3Aissue+label%3AI-unsound
+[Rust version 1.15.1]: https://blog.rust-lang.org/2017/02/09/Rust-1.15.1.html
+[discovered]: https://www.reddit.com/r/rust/comments/5roiq7/announcing_rust_115/dd8vujs/
