@@ -1,3 +1,23 @@
+This is a living document all about unsafety and general underhandedness. Please feel free to extend it with more information.
+
+## Articles and Blogs about Safely using Unsafety
+
+* [Rust Book] chapter on unsafe.
+* [Rustonomicon] is a book all about how to write safe unsafe code.
+* [Too Many Lists] is a book all about writing a doubly linked list, which needs `unsafe` to resolve the ambiguity on who is responsible for destroying the link list nodes.
+* [John Regehr] is a professor at the University of Utah, and has focused his research on automatically discovering software bugs. He also spoke about compiler fuzzing at the [Bay Area Rust Meetup][regehr-meetup] in 2014.
+* [RFC forming the Memory Model Strike Team]. This Rust Compiler subteam formed to explore, document, and improve how to safely use `unsafe` in Rust.
+* [If You Use Unsafe, You Should Be Using Compiletest][erickt-compiletest] - an article about using [compiletest] to test assumptions about unsafe code.
+
+[Rust Book]: https://doc.rust-lang.org/book/unsafe.html
+[Rustonomicon]: https://doc.rust-lang.org/nomicon/
+[Too Many Lists]: http://cglab.ca/~abeinges/blah/too-many-lists/book/
+[John Regehr]: http://blog.regehr.org/archives/category/software-correctness
+[regehr-meetup]: https://air.mozilla.org/rust-meetup-may-2014/
+[RFC forming the Memory Model Strike Team]: https://github.com/rust-lang/rfcs/blob/master/text/1643-memory-model-strike-team.md
+[erickt-compiletest]: http://erickt.github.io/blog/2015/09/22/if-you-use-unsafe/
+[compiletest]: https://github.com/laumann/compiletest-rs
+
 ## Code Health
 
 * [clippy] is a tool that adds many lints to the Rust compiler to catch common mistakes. See this [post] to understand how it can help.
@@ -27,13 +47,14 @@
 ## Testing
 
 * [quickcheck] is a library to generate random input for test cases.
+* [compiletest] is a test framework that allows developers to check if their code is properly failing to compile. This helps to validate if you are creating a safe wrapper around unsafe code.
 
 [quickcheck]: https://github.com/BurntSushi/quickcheck
+[compiletest]: https://github.com/laumann/compiletest-rs
 
-# Coding with Unsafe Code
+## Rust Bugs
 
-* [Rustonomicon] is a book all about how to write safe unsafe code.
-* [Too Many Lists] is a book all about writing a doubly linked list, which needs `unsafe` to resolve the ambiguity on who is responsible for destroying the link list nodes.
+* [I-unsound] - open soundness issues in the Rust compiler that are a likely target for avoiding the Rust 
 
-[Rustonomicon]: https://doc.rust-lang.org/nomicon/
-[Too Many Lists]: http://cglab.ca/~abeinges/blah/too-many-lists/book/
+[I-unsound]: https://github.com/rust-lang/rust/issues?q=is%3Aopen+is%3Aissue+label%3AI-unsound
+
