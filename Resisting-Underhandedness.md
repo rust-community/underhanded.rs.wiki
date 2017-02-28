@@ -9,6 +9,7 @@
 
 * [afl.rs] is a [Fuzz Testing][fuzz_testing] tool that generates pseudo-random data as input into a binary. It is built upon the tool [American fuzzy lop][afl]. See this [post][afl_post] to see how to get it up and running.
 * [cargo-fuzz] is a new fuzzing tool that is built upon the LLVM project [libfuzzer]. As opposed to [afl.rs], [libfuzzer] links directly to the thing-to-be-tested, and directly fuzzes a function.
+ * [Using cargo-fuzz to find bugs in capnproto-rust](https://dwrensha.github.io/capnproto-rust/2017/02/27/cargo-fuzz.html)
 * [rust-san] has a series of examples on how to use Rust's new experimental support for [AddressSanitizer], [LeakSanitizer], [MemorySanitizer], and [ThreadSanitizer].
 
 [afl.rs]: https://github.com/rust-fuzz/afl.rs
