@@ -1,4 +1,4 @@
-This is a living document all about unsafety and general underhandedness. Please feel free to extend it with more information.
+This is a living document all about unsafety and general underhandedness. Please help keep this article up to date with any and all relevant articles and links.
 
 ## Articles and Blogs about Safely using Unsafety
 
