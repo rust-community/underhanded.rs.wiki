@@ -46,9 +46,11 @@ This is a living document all about unsafety and general underhandedness. Please
 
 ## Testing
 
+* [Rust Book][testing-book] chapter on testing.
 * [quickcheck] is a library to generate random input for test cases.
 * [compiletest] is a test framework that allows developers to check if their code is properly failing to compile. This helps to validate if you are creating a safe wrapper around unsafe code.
 
+[testing-book]: https://doc.rust-lang.org/book/testing.html
 [quickcheck]: https://github.com/BurntSushi/quickcheck
 [compiletest]: https://github.com/laumann/compiletest-rs
 
