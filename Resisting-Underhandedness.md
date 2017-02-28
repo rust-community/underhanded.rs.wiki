@@ -8,6 +8,7 @@ This is a living document all about unsafety and general underhandedness. Please
 * [John Regehr] is a professor at the University of Utah, and has focused his research on automatically discovering software bugs. He also spoke about compiler fuzzing at the [Bay Area Rust Meetup][regehr-meetup] in 2014.
 * [RFC forming the Memory Model Strike Team]. This Rust Compiler subteam formed to explore, document, and improve how to safely use `unsafe` in Rust. Discussions from the team can be found [here][irlo-unsafe].
 * [If You Use Unsafe, You Should Be Using Compiletest][erickt-compiletest] - an article about using [compiletest] to test assumptions about unsafe code.
+* [Reflections on Rusting Trust] - an article exploring the implications attacks being hidden inside the Rust compiler, and how the community could prevent such attacks.
 
 [Rust Book]: https://doc.rust-lang.org/book/unsafe.html
 [Rustonomicon]: https://doc.rust-lang.org/nomicon/
@@ -18,6 +19,7 @@ This is a living document all about unsafety and general underhandedness. Please
 [irlo-unsafe]: https://internals.rust-lang.org/c/language-design/unsafe-code-guidelines
 [erickt-compiletest]: http://erickt.github.io/blog/2015/09/22/if-you-use-unsafe/
 [compiletest]: https://github.com/laumann/compiletest-rs
+[Reflections on Rusting Trust]: http://manishearth.github.io/blog/2016/12/02/reflections-on-rusting-trust/
 
 ## Testing
 
