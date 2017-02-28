@@ -6,7 +6,7 @@ This is a living document all about unsafety and general underhandedness. Please
 * [Rustonomicon] is a book all about how to write safe unsafe code.
 * [Too Many Lists] is a book all about writing a doubly linked list, which needs `unsafe` to resolve the ambiguity on who is responsible for destroying the link list nodes.
 * [John Regehr] is a professor at the University of Utah, and has focused his research on automatically discovering software bugs. He also spoke about compiler fuzzing at the [Bay Area Rust Meetup][regehr-meetup] in 2014.
-* [RFC forming the Memory Model Strike Team]. This Rust Compiler subteam formed to explore, document, and improve how to safely use `unsafe` in Rust.
+* [RFC forming the Memory Model Strike Team]. This Rust Compiler subteam formed to explore, document, and improve how to safely use `unsafe` in Rust. Discussions from the team can be found [here][irlo-unsafe].
 * [If You Use Unsafe, You Should Be Using Compiletest][erickt-compiletest] - an article about using [compiletest] to test assumptions about unsafe code.
 
 [Rust Book]: https://doc.rust-lang.org/book/unsafe.html
@@ -15,6 +15,7 @@ This is a living document all about unsafety and general underhandedness. Please
 [John Regehr]: http://blog.regehr.org/archives/category/software-correctness
 [regehr-meetup]: https://air.mozilla.org/rust-meetup-may-2014/
 [RFC forming the Memory Model Strike Team]: https://github.com/rust-lang/rfcs/blob/master/text/1643-memory-model-strike-team.md
+[irlo-unsafe]: https://internals.rust-lang.org/c/language-design/unsafe-code-guidelines
 [erickt-compiletest]: http://erickt.github.io/blog/2015/09/22/if-you-use-unsafe/
 [compiletest]: https://github.com/laumann/compiletest-rs
 
